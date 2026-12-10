@@ -1,5 +1,2 @@
+# No contact link for email here: GitHub does not show a mailto link on the page where a form is chosen. The address is in the README.
 blank_issues_enabled: true
-contact_links:
-  - name: Write by email
-    url: mailto:select1.dev@gmail.com?subject=Alljido
-    about: If you do not have a GitHub account
