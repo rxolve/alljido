@@ -1,0 +1,23 @@
+name: A train is in the wrong place
+description: A train where no train can be, a train that does not move, or a line with no trains
+labels: [trains]
+body:
+  - type: input
+    id: line
+    attributes:
+      label: Which line, and near which station?
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When did you see it? (Korean time if you can)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you see?
+      description: A screenshot helps
+    validations:
+      required: true

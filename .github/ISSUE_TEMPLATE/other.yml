@@ -1,0 +1,14 @@
+name: Something does not work, or a request
+description: A bug, a language you would like, or anything else
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      description: For example iPhone 15, Safari

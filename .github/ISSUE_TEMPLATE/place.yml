@@ -1,0 +1,18 @@
+name: A place or landmark is wrong or missing
+description: A wrong name, a name in the wrong spot, a missing landmark, or one that does not look like itself
+labels: [map]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which place?
+      description: Its name, and a link to the map there if you can (the Share button copies one)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong or missing?
+      description: A screenshot helps
+    validations:
+      required: true
